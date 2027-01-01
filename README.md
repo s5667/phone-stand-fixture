@@ -28,7 +28,7 @@ Six constraints against six degrees of freedom, so the phone has exactly one pla
 
 The walls are 8 mm wide and 8 mm tall, and both have a 3 x 3 mm undercut where they meet the plate. The undercut is the part that makes the location work: a phone's edge is rounded, and without a relief the rounded edge would land on the fillet at the bottom of the wall and hold the flat of the phone off the plate. With the undercut, the flat of the phone lands on the plate face and the straight part of its edge touches the wall.
 
-The phone the fixture is drawn around is 162 x 77 x 10 mm. Both walls run a little past the far edges of the phone (172 against 162, 84 against 77), and the phone is 10 mm thick against 8 mm walls, so 2 mm of the phone stands proud of the walls — which is what you take hold of to lift it out.
+The phone the fixture is drawn around is 162 x 77 x 10 mm. Both walls run a little past the far edges of the phone (172 against 162, 84 against 77), and the phone is 10 mm thick against 8 mm walls, so 2 mm of the phone stands proud of the walls, which is what you take hold of to lift it out.
 
 ## Dimensions
 
@@ -51,7 +51,7 @@ All in millimetres, taken from the drawing.
 
 The window is a Ø28 hole straight through the plate, with a Ø38 x 3 mm recess around it on the phone side. Each of those numbers is doing a job.
 
-- **Ø28 clear.** The hole has to be wider than the camera island — the raised block the lenses sit in, usually 20-30 mm across on a phone this size — so the lens sees the subject and not the far edge of the hole. A much bigger hole would take away the plate area the phone body rests on, and the phone would start to bridge the hole instead of sitting on the plate.
+- **Ø28 clear.** The hole has to be wider than the camera island, the raised block the lenses sit in (usually 20-30 mm across on a phone this size), so the lens sees the subject and not the far edge of the hole. A much bigger hole would take away the plate area the phone body rests on, and the phone would start to bridge the hole instead of sitting on the plate.
 - **Ø38 x 3 recess.** The camera bump stands proud of the back of the phone. Without a recess the phone would rock on the lens ring and sit at an angle, which is exactly the error the fixture is meant to remove. The recess swallows the bump so the flat of the phone lands on the plate.
 - **+0.2 / -0 on the Ø28.** The hole is a working aperture, not a locating feature, so the tolerance is one-sided: it may come out a little larger than nominal, never smaller. A hole that comes out under size starts to vignette the picture.
 - **Not on the centre line.** Measured off the drawing, the centre of the window is about 24 mm from the long edge that runs along the 172 mm wall, and about 22 mm from the far short end of the phone. That is where the camera sits on a phone, so the window follows the phone rather than the middle of the plate.
@@ -94,9 +94,9 @@ Two Ø5 holes are drawn on the plate just outside the phone outline, about 8 mm 
 
 ## Files
 
-- `fixture-drawing.pdf` — the drawing as exported from AutoCAD: plan view, front view, dimensions and notes.
-- `fixture-drawing.png` — the same drawing as an image, for this page.
-- `LICENSE` — MIT.
+- `fixture-drawing.pdf`: the drawing as exported from AutoCAD, with the plan view, the front view, the dimensions and the notes.
+- `fixture-drawing.png`: the same drawing as an image, for this page.
+- `LICENSE`: MIT.
 
 ## About this drawing
 
